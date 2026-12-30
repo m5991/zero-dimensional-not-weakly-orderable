@@ -1,0 +1,14 @@
+{
+  "export_file_path": "check/export.ndjson",
+  "use_stdin": false,
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "pp_declars": ["IsSelection", "HasSelection", "finiteFamily", "exactFamily", "WeaklyOrderable",
+    "ZeroDim.exists_zeroDimensional_space", "ZeroDim.question_48",
+    "ZeroDim.weak_orderability_zeroDimensional"],
+  "pp_output_path": "check/nanoda_statements.txt",
+  "pp_to_stdout": false,
+  "print_success_message": true
+}

@@ -1,0 +1,22 @@
+Output of our run on 30 December 2026 (Lean 4.36.0, Mathlib v4.36.0).
+
+$ ./check/run.sh --no-cache-get
+== 1. Lean: compile the file and print the axioms
+⚠ [18250/18252] Built ZeroDimensional (50s)
+warning: ZeroDimensional.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ZeroDimensional.lean:2092:0: 'ZeroDim.exists_zeroDimensional_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZeroDimensional.lean:2093:0: 'ZeroDim.question_48' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZeroDimensional.lean:2094:0: 'ZeroDim.weak_orderability_zeroDimensional' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18251/18252] Ran ZeroDimensional:irArts
+warning: ZeroDimensional.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18252 jobs).
+== 2. Lean's own kernel again, reading the compiled file (leanchecker-paranoid)
+accepted
+== 3. nanoda, an independent kernel written in Rust, on the exported proof
+Checked 22467 declarations with no errors
+The statements as nanoda reads them are in check/nanoda_statements.txt
+
+$ python3 check/definitions.py Chapter17.lean
+IsSelection: identical
+HasSelection: identical
+finiteFamily: identical
